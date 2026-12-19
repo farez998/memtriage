@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+cases/
+samples/case-phish-c2/report/
+# never commit real memory images or dumps
+*.raw
+*.mem
+*.vmem
+*.dmp
+*.lime
