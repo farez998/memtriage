@@ -1,0 +1,50 @@
+[
+  {
+    "Offset": 1,
+    "Proto": "TCPv4",
+    "LocalAddr": "10.0.5.23",
+    "LocalPort": 49710,
+    "ForeignAddr": "198.51.100.20",
+    "ForeignPort": 443,
+    "State": "ESTABLISHED",
+    "PID": 3020,
+    "Owner": "chrome.exe",
+    "Created": "2026-11-03T14:02:05+00:00"
+  },
+  {
+    "Offset": 2,
+    "Proto": "TCPv4",
+    "LocalAddr": "10.0.5.23",
+    "LocalPort": 49802,
+    "ForeignAddr": "203.0.113.45",
+    "ForeignPort": 80,
+    "State": "CLOSED",
+    "PID": 4388,
+    "Owner": "powershell.exe",
+    "Created": "2026-11-03T14:09:16+00:00"
+  },
+  {
+    "Offset": 3,
+    "Proto": "TCPv4",
+    "LocalAddr": "10.0.5.23",
+    "LocalPort": 49815,
+    "ForeignAddr": "203.0.113.45",
+    "ForeignPort": 4444,
+    "State": "ESTABLISHED",
+    "PID": 4700,
+    "Owner": "rundll32.exe",
+    "Created": "2026-11-03T14:09:25+00:00"
+  },
+  {
+    "Offset": 4,
+    "Proto": "TCPv4",
+    "LocalAddr": "0.0.0.0",
+    "LocalPort": 135,
+    "ForeignAddr": "0.0.0.0",
+    "ForeignPort": 0,
+    "State": "LISTENING",
+    "PID": 912,
+    "Owner": "svchost.exe",
+    "Created": "2026-11-03T14:00:05+00:00"
+  }
+]

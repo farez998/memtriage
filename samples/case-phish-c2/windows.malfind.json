@@ -1,0 +1,26 @@
+[
+  {
+    "PID": 4700,
+    "Process": "rundll32.exe",
+    "Start VPN": "0x2a40000",
+    "End VPN": "0x2a5ffff",
+    "Tag": "VadS",
+    "Protection": "PAGE_EXECUTE_READWRITE",
+    "CommitCharge": 32,
+    "PrivateMemory": 1,
+    "Hexdump": "4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00",
+    "Disasm": "dec ebp; pop edx; nop"
+  },
+  {
+    "PID": 3020,
+    "Process": "chrome.exe",
+    "Start VPN": "0x1f00000",
+    "End VPN": "0x1f0ffff",
+    "Tag": "VadS",
+    "Protection": "PAGE_EXECUTE_READWRITE",
+    "CommitCharge": 16,
+    "PrivateMemory": 1,
+    "Hexdump": "55 48 89 e5 48 83 ec 20 48 8b 45 10 48 89 c1 e8",
+    "Disasm": "push rbp; mov rbp, rsp"
+  }
+]

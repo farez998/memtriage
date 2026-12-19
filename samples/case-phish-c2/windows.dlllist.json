@@ -1,0 +1,47 @@
+[
+  {
+    "PID": 652,
+    "Process": "lsass.exe",
+    "Base": 140694538682368,
+    "Size": 65536,
+    "Name": "lsass.exe",
+    "Path": "C:\\Windows\\System32\\lsass.exe",
+    "LoadTime": "2026-11-03T14:00:03+00:00"
+  },
+  {
+    "PID": 780,
+    "Process": "svchost.exe",
+    "Base": 140694807117824,
+    "Size": 65536,
+    "Name": "svchost.exe",
+    "Path": "C:\\Windows\\System32\\svchost.exe",
+    "LoadTime": "2026-11-03T14:00:04+00:00"
+  },
+  {
+    "PID": 4620,
+    "Process": "svchost.exe",
+    "Base": 4194304,
+    "Size": 196608,
+    "Name": "svchost.exe",
+    "Path": "C:\\Users\\jdoe\\AppData\\Roaming\\svchost.exe",
+    "LoadTime": "2026-11-03T14:12:40+00:00"
+  },
+  {
+    "PID": 4700,
+    "Process": "rundll32.exe",
+    "Base": 140695075553280,
+    "Size": 65536,
+    "Name": "rundll32.exe",
+    "Path": "C:\\Windows\\System32\\rundll32.exe",
+    "LoadTime": "2026-11-03T14:09:21+00:00"
+  },
+  {
+    "PID": 4700,
+    "Process": "rundll32.exe",
+    "Base": 6442450944,
+    "Size": 131072,
+    "Name": "msupd.dll",
+    "Path": "C:\\Users\\jdoe\\AppData\\Local\\Temp\\msupd.dll",
+    "LoadTime": "2026-11-03T14:09:21+00:00"
+  }
+]
