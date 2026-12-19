@@ -1,0 +1,8 @@
+indicator,type
+203.0.113.45,ip
+203.0.113.45:4444,ip:port
+203.0.113.45:80,ip:port
+C:\Users\jdoe\AppData\Local\Temp\msupd.dll,path
+C:\Users\jdoe\AppData\Roaming\svchost.exe,path
+http://203.0.113.45/msupd.dll,url
+http://203.0.113.45/stage2.ps1,url
